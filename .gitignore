@@ -1,0 +1,16 @@
+# Ignore model weight files and large artifacts
+*.h5
+model/
+uploads/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editor
+.vscode/
+.DS_Store
